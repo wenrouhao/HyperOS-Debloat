@@ -12,6 +12,11 @@ output/
 # 日志
 *.log
 
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo
+
 # 本地回归测试脚本（不入库）
 test/
 .tmp/
